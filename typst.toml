@@ -1,9 +1,9 @@
 [package]
 name = "palimset"
-version = "0.1.0"
+version = "0.2.0"
 entrypoint = "lib.typ"
 authors = ["Takeru Hashimoto"]
 license = "MIT"
-description = "A package that shows the differences between two documents."
+description = "Structural diffs for Typst documents, including text, math, figures, and tables."
 repository = "https://github.com/tkrhsmt/palimset"
 exclude = ["example/"]
